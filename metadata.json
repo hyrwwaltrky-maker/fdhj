@@ -1,0 +1,5 @@
+{
+  "name": "Socratic Math Tutor AI",
+  "description": "An AI-powered math tutor that guides users through complex calculus and algebra problems step-by-step. Upload a photo of a problem, and the AI will walk you through the solution, explaining concepts along the way.",
+  "requestFramePermissions": []
+}
